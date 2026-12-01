@@ -19,5 +19,5 @@ This project analyzes e-commerce delivery delays to identify bottlenecks in the 
 *   [x] Dataset downloaded and profiled (Week 1)
 *   [x]   Power Query Transformation Log (Week 2)
 *   [x] Power BI Data Modelling,Dax Measures and Updated Power BI File (.pbix) (Week 3)
-*   [ ] 4 page Dashboard(Week 4)
-*   [ ] Final Project Report PDF (Week 5)
+*   [x] 4 page Dashboard(Week 4)
+*   [x] Final Project Report PDF (Week 5)
